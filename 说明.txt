@@ -1,0 +1,12 @@
+本文件夹为作品集网站源文件（06_Website）
+
+离线查看：直接双击 index.html 用浏览器打开即可，样式与交互均为相对路径，无需联网、无需构建。
+线上地址：https://lxh113377.github.io/jzw-software-portfolio/
+代码仓库：https://github.com/lxh113377/jzw-software-portfolio
+
+文件说明：
+  index.html  页面结构
+  style.css   全部样式（手写，无框架）
+  script.js   交互脚本（手写，无依赖）
+  avatar.png  头像（README 与页面共用）
+  README.md   仓库说明
