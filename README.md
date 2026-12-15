@@ -18,4 +18,12 @@ https://lxh113377.github.io/jzw-software-portfolio/
 
 ## 作者
 
-<img src="avatar.png" width="160" alt="author avatar">
+| 项目 | 内容 |
+| --- | --- |
+| 姓名 | 姜智文 |
+| 学号 | 202599013361 |
+| 班级 | 25专软件1班 |
+| 专业 | 软件技术（江西科技学院） |
+| 邮箱 | 3753318894@qq.com |
+
+<img src="avatar.png" width="160" alt="姜智文的头像">
